@@ -1,0 +1,29 @@
+<Context>
+	<Resource
+         name="jdbc/hartis"
+         auth="Container"
+         type="javax.sql.DataSource"
+         driverClassName="oracle.jdbc.OracleDriver"
+         url="jdbc:oracle:thin:@DEVRTGSDBO34-SCAN:1523/DEVHARTIS"
+         username="HARTIS"
+         password="HARTIS"
+         connectionProperties="SetBigStringTryClob=true"
+         maxTotal="35"
+         maxIdle="5"
+         maxWaitMillis="10000"
+         />
+         
+    <Resource
+         name="jdbc/dsscheckeroracle"
+         auth="Container"
+         type="javax.sql.DataSource"
+         driverClassName="oracle.jdbc.OracleDriver"
+         url="jdbc:oracle:thin:@DEVRTGSDBO34-SCAN:1523/DEVSSYS"
+         username="DSSCHECKER"
+         password="SSYS"
+         connectionProperties="SetBigStringTryClob=true"
+         maxTotal="50"
+         maxIdle="5"
+         maxWaitMillis="10000"
+         />
+</Context>
